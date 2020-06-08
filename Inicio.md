@@ -27,6 +27,34 @@ Las motivaciones por las que he decidido iniciar este proyecto son las siguiente
 
 Inicialmente el alcance del proyecto consistía en sustituir la caja por una nueva con una ilustración acorde al juego, sin pretensiones de emplear la ilustración original.
 
-Buscando la forma de hacerlo di con [Ludotipia](https://www.tipia.es/ludotipia), una imprenta que se dedica a hacer prototipos de juegos y también versiones definitivas de estos. También encontré [Ludo](https://asociacionludo.com/asociacion), la asociación de creadores de juegos, y desde ahí llegué a la web de [Spielmaterial](https://www.spielematerial.de/en/), una especie de combinación entre tienda e imprenta que vende componentes prefabricados y personalizables para desarrollar prototipos a bajo coste.
+Buscando la forma de hacerlo di con [Ludotipia](https://www.tipia.es/ludotipia), una imprenta especializada en juegos de mesa. También encontré [Ludo](https://asociacionludo.com/asociacion), la asociación de creadores de juegos. Desde ahí llegué a la web de [Spielmaterial](https://www.spielematerial.de/en/), una tienda que vende componentes prefabricados y personalizables, sobretodo a través de etiquetas adhesivas que la propia Spielmaterial imprime, para desarrollar prototipos a bajo coste.
 
-Encontrar estas webs y comprobar que, gracias a imprentas y tiendas como estas, es relativamente sencillo para cualquiera desarrollar un prototipo de un juego con ciertos estándares de calidad, me animó a desarrolar una versión personalizada de Caylus que abarcase todos los componentes del juego. Por otra parte, el número de componentes no es muy elevado, lo que me anima más aún a llevar a cabo este proyecto.
+Comprobar que existe un ecosistema que facilita a cualquiera desarrollar un prototipo con ciertos estándares de calidad, me animó a desarrollar una versión personalizada de Caylus abarcando todos los componentes del juego, cuyo número, además, no es muy elevado.
+
+Estos son los componentes:
+
+- Caja
+- Manual
+- Tablero
+- Fichas de edificio
+    - 6 de edificios neutrales
+    - 8 de edificios de madera
+    - 10 de edificios de piedra
+    - 7 de residencias
+    - 9 de edificios de prestigio
+- Piezas de madera
+    - Piezas de jugador (5 colores: azul, naranja, negro, rojo, verde)
+        - 30 cilindros (6 de cada color)
+        - 100 casas (20 de cada color)
+        - 35 discos (7 de cada color)
+    - 140 cubos
+        - 30 de comida (rosa)
+        - 30 de madera (marrón)
+        - 30 de tela (azul real)
+        - 30 de piedra (gris)
+        - 20 de oro (amarillo)
+    - 1 cilindro blanco de alguacil
+    - 1 disco blanco de preboste
+- Monedas de denier de cartón
+    - 30 de 1
+    - 10 de 5
