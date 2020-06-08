@@ -35,7 +35,7 @@ Estos son los componentes:
 
 - Caja
 - Manual
-- Tablero
+- [Tablero](./Tablero)
 - Fichas de edificio
     - 6 de edificios neutrales
     - 8 de edificios de madera
