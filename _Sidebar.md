@@ -1,1 +1,1 @@
-[Inicio](/Inicio)
+* [Inicio](./Inicio)
