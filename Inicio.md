@@ -55,6 +55,6 @@ Estos son los componentes:
         - 20 de oro (amarillo)
     - 1 cilindro blanco de alguacil
     - 1 disco blanco de preboste
-- 40 monedas de denier de cartón
+- 40 [monedas](./Monedas) de denier de cartón
     - 30 de 1
     - 10 de 5
