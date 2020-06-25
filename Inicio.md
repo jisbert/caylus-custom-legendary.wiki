@@ -36,14 +36,14 @@ Estos son los componentes:
 - Caja
 - Manual
 - [Tablero](./Tablero)
-- Fichas de edificio
+- 40 fichas de edificio
     - 6 de edificios neutrales
     - 8 de edificios de madera
     - 10 de edificios de piedra
     - 7 de residencias
     - 9 de edificios de prestigio
-- Piezas de madera
-    - Piezas de jugador (5 colores: azul, naranja, negro, rojo, verde)
+- 307 piezas de madera
+    - 165 piezas de jugador (5 colores: azul, naranja, negro, rojo, verde)
         - 30 cilindros (6 de cada color)
         - 100 casas (20 de cada color)
         - 35 discos (7 de cada color)
@@ -55,6 +55,6 @@ Estos son los componentes:
         - 20 de oro (amarillo)
     - 1 cilindro blanco de alguacil
     - 1 disco blanco de preboste
-- Monedas de denier de cartón
+- 40 monedas de denier de cartón
     - 30 de 1
     - 10 de 5
